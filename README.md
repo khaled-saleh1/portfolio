@@ -1,14 +1,20 @@
-# Software Developer Folio ⚡️ [![GitHub](https://img.shields.io/github/license/saadpasta/developer-portfolio?color=blue)](https://github.com/saadpasta/developerFolio/blob/master/LICENSE) [![GitHub stars](https://img.shields.io/github/stars/saadpasta/developerFolio)](https://github.com/saadpasta/developerFolio/stargazers)  [![All Contributors](https://img.shields.io/badge/all_contributors-4-orange.svg?style=flat-square)](#contributors)
+# Portfolio
 
-# Portfolio Website
+My portfolio site: https://khaled-saleh1.github.io/portfolio/
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, and work experiences, built using a customizable template by [DeveloperFolio](https://github.com/saadpasta/developerFolio).
+The page opens with a small MultiView, a simplified version of a feature I work on at Matrox: several sources on one
+screen, where losing one never stops the others.
 
-[![GitHub stars](https://img.shields.io/github/stars/saadpasta/developerFolio)](https://github.com/saadpasta/developerFolio/stargazers)
+- `src/content.js` holds all the text. Edit this file to update the site.
+- `src/multiview.js` holds the demo's rules, with tests in `src/multiview.test.js`.
+- `src/MultiView.jsx` and `src/Scenes.jsx` draw the demo.
+- `public/Khaled_Saleh_Resume.pdf` is the resume. Replace the file to update it.
 
-## Contact
+Built with React and Vite.
 
-Feel free to reach out if you'd like to collaborate or have any questions about my work.
-
-- Email: ksaleh10611@gmail.com
-- LinkedIn: [Khaled Saleh](https://www.linkedin.com/in/khaled-saleh6/)
+```bash
+npm install
+npm run dev      # work on it locally
+npm test         # run the tests
+npm run deploy   # build and publish to GitHub Pages
+```
