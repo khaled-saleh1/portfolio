@@ -73,7 +73,7 @@ export const jobs = [
     place: 'Waterloo, ON',
     dates: 'September to December 2022',
     points: [
-      'Built machine learning models for patient data, raising accuracy from 65% to about 80% and cutting processing time from about 6 minutes to about 4.',
+      'Built machine learning models for patient data, raising accuracy from 65% to about 80% and cutting processing time by about 30%.',
       'Specialized in neural networks, using Python to predict health measures such as blood pressure from five inputs.',
     ],
     stack: 'Python, neural networks',
