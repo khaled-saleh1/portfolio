@@ -74,7 +74,7 @@ export const jobs = [
     dates: 'September to December 2022',
     points: [
       'Built machine learning models for patient data, raising accuracy from 65% to about 80% and cutting processing time by about 30%.',
-      'Specialized in neural networks, using Python to predict health measures such as blood pressure from five inputs.',
+      'Specialized in neural networks, using Python to predict patient health metrics from five inputs.',
     ],
     stack: 'Python, neural networks',
   },
